@@ -7,7 +7,7 @@
 
 ![Mini robot car with ESP32 and live video](images/cover.png)
 
-> 🚧 **Work in progress.** The shell is designed and checked in CAD (no collisions with the parts, screws and inserts checked one by one) and both firmwares compile without errors, but the robot **has not been printed or tested on real hardware yet**. Images are FreeCAD renders. The STL files will still change before the final version. Photos, a video and the fixes found on the bench will follow.
+> The shell is designed and checked in CAD (no collisions with the parts, screws and inserts checked one by one) and both firmwares compile without errors, but the robot **has not been printed or tested on real hardware yet**. Images are FreeCAD renders. The STL files will still change before the final version. Photos, a video and the fixes found on the bench will follow.
 
 A small **two-wheel robot** with a **roller-shaped body** as wide as its wheels and a **turning head** carrying an **HC-SR04** ultrasonic sensor and an **ESP32-CAM**. You drive it from the phone browser with an on-screen joystick while watching the **live video**, or switch to **autonomous mode**: when it finds an obstacle it stops, looks left and right and takes the clearer way. An **ESP32 DevKit** is the brain (motors, sensor, servo, battery, web page); the ESP32-CAM only streams video. The robot creates its own WiFi network: no router, no Internet, no app.
 
